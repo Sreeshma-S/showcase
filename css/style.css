@@ -595,6 +595,7 @@ img {
       /* width:450px !important; */
       width:150px !important;
       text-align:center;
+      margin-left: 25px;
   }
   .company-description {
       text-align:justify;
