@@ -130,9 +130,15 @@ img {
     font-weight: bold;
 }
 
-.skills-sm, .text-left {
+.text-left {
     margin-left: 10px;
     text-align: left !important;
+}
+
+
+.skills-sm {
+    margin-left: 10px;
+    text-align: center !important;
 }
 
 .identity-card button {
@@ -625,6 +631,8 @@ img {
 
 }
 
+
+
 .row:after {
   content: "";
   display: table;
@@ -653,7 +661,7 @@ img {
     background-image: linear-gradient(45deg, #F27121, #E94057, #8A2387);
     width: 3px;
     height: 100%;
-}
+} 
 
 .timeline-circle {
     position: absolute;
@@ -682,7 +690,7 @@ img {
     /* About */
     .intro-area {
         max-width: 600px;
-        margin-left: 5%;
+        /* margin-left: 5%; */
     }
     .identity-card {
         max-width: 290px;
@@ -795,6 +803,7 @@ img {
     .text-greet {
         font-size: 22px !important;
         font-weight: bold;
+        text-align: right;
     }
 }
 
@@ -938,7 +947,8 @@ img {
         /* width: 700px;
         height: 550px; */
         width: 375px;
-        height: 600px;
+        /* height: 600px; */
+        height: 750px;
         top: 20%;
     }
     .identity-card {
@@ -947,7 +957,7 @@ img {
         top: -17%;
     }
     .intro-area {
-        top: 45%;
+        top: 70%;
     }
     .text-greet {
         text-align: right;
@@ -966,7 +976,8 @@ img {
     /* About */
     .identity-card {
         max-width: 220px;
-        left: -68%;
+        /* left: -68%; */
+        left: -20%;
     }
 }
 
