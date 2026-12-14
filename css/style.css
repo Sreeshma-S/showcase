@@ -545,116 +545,119 @@ img {
 }
 
 .experience {
-  background:$skillsBg;
-  position:relative;
-  color:$skillsColor;
-  font-weight:300;
-  min-height:100%;
-  min-height:100vh;
-  @include breakpoint(brother-bear) { width: 100%; } 
-  
-  h3.experience-title {
-    color:$linkColor;
-    text-align:left;
-    text-transform:uppercase;
-    margin-bottom:20px;
-  }
+    position:relative;
+    font-weight:300;
+    min-height:100%;
+    min-height:100vh;
 
-  .company-wrapper {
+    h3.experience-title {
+        text-align:left;
+        text-transform:uppercase;
+        margin-bottom:20px;
+  }
+}
+
+.company-wrapper {
     width:30%;
     float:left;
     text-align:left;
     padding-right:5%;
     margin-bottom:60px;
-    @include breakpoint(baby-bear) {width:100%; margin-bottom:20px;}
-  }
-  .job-wrapper {
+    border: 2px solid green;
+}
+
+.job-wrapper {
     width:70%;
     float:left;
     text-align:left;
     padding-right:5%;
     margin-bottom:60px;
-    @include breakpoint(baby-bear) {width:100%;margin-bottom:40px;}
-  }
-  .experience-company {
-      color:black;
-      margin-bottom:15px;
-      font-size:14px;
-      font-weight:600;
-      
-  }
-  .experience-title {
-      color:black;
-      margin-bottom:15px;
-  }
-  .job-title{
-      color:black;
-      margin-bottom:15px;
-      font-size:14px;
-      font-weight:550;
-      width:450px !important;
-      /* width:150px !important; */
-      text-align:center;
-      margin-left: 25px;
-  }
-  .company-description {
-      text-align:justify;
-      font-size:13px;
-      font-weight:500;
-      width:400px !important;
-      /* width:200px !important; */
-      margin-left:30px;
-  }
-  .education-title {
-      color:black;
-      margin-bottom:15px;
-      font-size:16px;
-      font-weight:600;
-      width:300px !important;
-      /* width:150px !important; */
-  }
-  .degree-title {
+    border: 2px solid red;
+}
+
+.experience-company {
+    color:black;
+    margin-bottom:15px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.job-duration {
+    font-size:11px;
+}
+
+.experience-title {
+    color:black;
+    margin-bottom:15px;
+}
+
+.job-title{
+    color:black;
+    margin-bottom:15px;
+    font-size:14px;
+    font-weight:550;
+    width:450px !important;
+    /* width:150px !important; */
+    text-align:center;
+    margin-left: 25px;
+}
+
+.company-description {
+    text-align:justify;
+    font-size:13px;
+    font-weight:500;
+    width:400px !important;
+    /* width:200px !important; */
+    margin-left:30px;
+}
+
+.education-title {
+    color:black;
+    margin-bottom:15px;
+    font-size:16px;
+    font-weight:600;
+    width:300px !important;
+    /* width:150px !important; */
+}
+
+.degree-title {
     font-size:14px;
     font-weight:550;
     width:500px !important;
     /* width:200px !important; */
     text-align:center;
-  }
-  .degree-description {
+}
+
+.degree-description {
     font-size:13px;
     font-weight:500;
     margin-left:30px;
     width:450px !important;
     /* width:150px !important; */
     text-align:center;
-  }
-
-
 }
 
-
-
 .row:after {
-  content: "";
-  display: table;
-  clear: both;
+    content: "";
+    display: table;
+    clear: both;
 }
 
 .resume-download-container {
-  height: 200px;
-  position: relative;
+    height: 200px;
+    position: relative;
 }
 
 .btn-center {
-  margin: 0;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  -ms-transform: translate(-50%, -50%);
-  transform: translate(-50%, -50%);
-  width: auto;
-  background: #D0B49F;
-  color: grey;
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    width: auto;
+    background: #D0B49F;
+    color: grey;
 }
 
 .timeline-middle {
@@ -745,6 +748,18 @@ img {
     .text-des {
         font-size: 19px !important;
     }
+    .resume-container {
+        max-width:750px !important;
+    }
+    .resume-card{
+        max-width:585px;
+    }
+    .company-description {
+        width:325px !important;
+    }
+    .job-title{
+        width:325px !important;
+    }
 }
 
 @media (max-width: 1400px) {
@@ -805,6 +820,40 @@ img {
         font-size: 22px !important;
         font-weight: bold;
         text-align: right;
+    }
+    .resume-container {
+        max-width:650px !important;
+    }
+    .resume-card {
+        max-width:485px;
+    }
+    .company-description {
+        width:250px !important;
+        font-size:11px;
+    }
+    .job-title {
+        width:250px !important;
+        font-size:12px;
+    }
+    .experience-company {
+        font-size:12px;
+    }
+    .job-duration {
+        font-size:10px;
+    }
+    .experience-title {
+        font-size: 18px;
+    }
+    .education-title {
+        font-size:12px;
+    }
+    .degree-title {
+        width:250px !important;
+        font-size:12px;
+    }
+    .degree-description {
+        font-size:11px;
+        width:250px !important;
     }
 }
 
