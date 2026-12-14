@@ -592,8 +592,8 @@ img {
       margin-bottom:15px;
       font-size:14px;
       font-weight:550;
-      /* width:450px !important; */
-      width:150px !important;
+      width:450px !important;
+      /* width:150px !important; */
       text-align:center;
       margin-left: 25px;
   }
@@ -601,8 +601,8 @@ img {
       text-align:justify;
       font-size:13px;
       font-weight:500;
-      /* width:400px !important; */
-      width:200px !important;
+      width:400px !important;
+      /* width:200px !important; */
       margin-left:30px;
   }
   .education-title {
@@ -610,22 +610,22 @@ img {
       margin-bottom:15px;
       font-size:16px;
       font-weight:600;
-      /* width:300px !important; */
-      width:150px !important;
+      width:300px !important;
+      /* width:150px !important; */
   }
   .degree-title {
     font-size:14px;
     font-weight:550;
-    /* width:500px !important; */
-    width:200px !important;
+    width:500px !important;
+    /* width:200px !important; */
     text-align:center;
   }
   .degree-description {
     font-size:13px;
     font-weight:500;
     margin-left:30px;
-    /* width:450px !important; */
-    width:150px !important;
+    width:450px !important;
+    /* width:150px !important; */
     text-align:center;
   }
 
