@@ -615,9 +615,12 @@ img {
 }
 
 .degree-title {
+    color:black;
+    margin-bottom:15px;
     font-weight:550;
-    width:500px !important;
+    width:450px !important;
     text-align:center;
+    margin-left: 30px;
 }
 
 .degree-description {
